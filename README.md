@@ -4,8 +4,6 @@ Print a template, fill it in with a pen, take a photo of it, and get a real font
 
 **[Open the tool](https://instantsolverlab.github.io/handwriting-font/)**
 
-![Own Hand showing a sentence in a handwriting font, with spacing and thickness sliders and the three steps below](screenshot.png)
-
 ## Your handwriting stays on your device
 
 Your pages are read by your own browser and are never uploaded. The page also carries a security policy (`connect-src 'none'`) that tells the browser to block the page's own network connections.
